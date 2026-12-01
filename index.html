@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d4f91">
+<title>Жесты → текст</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top">
+ <div class="brand"><div class="logo" id="lg"></div><div><h1 data-t="t"></h1><p class="sub" data-t="sub"></p></div></div>
+ <div class="tools"><span class="pill" id="cnt"></span><div class="lg"><button id="l0" class="on">RU</button><button id="l1">КЫР</button></div></div>
+</header>
+<div class="card hello"><span id="hi"></span><input id="nm" data-p="nph" maxlength="40"><button class="p" id="nsave" data-t="nsave"></button><button id="nme" data-t="nme"></button></div>
+<ol class="steps"><li><b>1</b><span data-t="s1"></span></li><li><b>2</b><span data-t="s2"></span></li><li><b>3</b><span data-t="s3"></span></li></ol>
+<div class="grid">
+ <section class="card">
+  <div class="cam">
+   <video id="v" playsinline muted></video><canvas id="c"></canvas>
+   <i class="cr a"></i><i class="cr b"></i><i class="cr c"></i><i class="cr d"></i>
+   <div class="pill" id="g"></div>
+   <div id="hud"><div id="hl"></div><div id="hw"></div><div class="bar"><i id="pr"></i></div></div>
+   <div id="ph"><div class="big" id="bigico"></div><button class="p" id="start"></button></div>
+  </div>
+  <div class="row"><button id="timer"></button></div>
+  <div id="st"></div>
+ </section>
+ <section class="card">
+  <div class="h" data-t="txt"></div>
+  <div class="out" id="out"></div>
+  <div class="row"><button class="p" id="fin" data-t="fin"></button><button id="clr" data-t="clr"></button></div>
+  <div class="h" style="margin-top:22px" data-t="srch"></div>
+  <div class="srch"><input id="q" data-p="sph"><a id="go" target="_blank" rel="noopener"><button class="p" data-t="go"></button></a></div>
+ </section>
+</div>
+<section class="card sec">
+ <div class="h" data-t="sos"></div>
+ <div class="sos">
+  <a href="tel:101" style="--c:#c0562f"><em>🚒</em><b>101</b><span data-t="n101"></span></a>
+  <a href="tel:102" style="--c:#1d4f91"><em>🚓</em><b>102</b><span data-t="n102"></span></a>
+  <a href="tel:103" style="--c:#2e8b6e"><em>🚑</em><b>103</b><span data-t="n103"></span></a>
+  <a href="tel:104" style="--c:#b08a1e"><em>⚠️</em><b>104</b><span data-t="n104"></span></a>
+  <a href="tel:112" style="--c:#b83a64"><em>🆘</em><b>112</b><span data-t="n112"></span></a>
+ </div>
+</section>
+<section class="card sec">
+ <div class="h" data-t="rev"></div><p class="note" data-t="revn"></p><input id="rq" data-p="rph" style="width:100%"><div class="cards" id="rout" style="margin-top:12px"></div>
+</section>
+<section class="card sec">
+ <div class="h" data-t="dict"></div>
+ <p class="note" data-t="note"></p>
+ <input id="flt" data-p="flt" style="width:100%;margin-bottom:12px">
+ <div class="tabs" id="tabs"></div>
+ <div id="dict"></div>
+</section>
+<p class="note" data-t="road" style="margin-top:16px"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
